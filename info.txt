@@ -1,0 +1,26 @@
+git - tool 
+local to remote code 
+code merge
+security
+
+Web-applications
+
+GitHub
+GitLab
+GitBucket
+AzureDevops
+
+
+How to start - 
+
+Download and Install Git 
+https://git-scm.com/install/windows
+https://github.com/signup
+
+username-yourusername
+email - youremailaddress
+
+// open - cmd
+git --version
+git config --global user.name "yourname"
+git config --global user.email "youremailaddressforSignup"
